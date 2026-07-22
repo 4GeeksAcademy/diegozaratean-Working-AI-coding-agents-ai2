@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Engineering Fundamentals - 4Geeks Academy</title>
+  <link rel="stylesheet" href="/AI_ENGINEERING_FUNDAMENTALS/styles.css" />
+  <!-- Google Fonts para tipografía limpia estilo 4Geeks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVEGACIÓN Y CONTENEDOR PRINCIPAL -->
+  <div class="slides-wrapper">
+    
+    <!-- SLIDE 1: PORTADA -->
+    <section class="slide active reference-slide hero-slide" id="slide-1">
+      <div class="geeks-header">
+        <span class="module-title">AI Engineering Fundamentals</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content hero-content">
+        <div class="hero-main">
+          <div class="hero-badge">CURSO COMPLETO</div>
+          <h1>Aprende a Dominar la IA en Desarrollo</h1>
+          <p class="hero-subtitle">Guia completa para integrar LLMs, Agentes de Codigo y Formatos Estructurados en tu flujo de trabajo profesional.</p>
+          <div class="hero-meta">
+            <span>4 Modulos Clave</span>
+            <span>Practico y Teorico</span>
+          </div>
+        </div>
+        <aside class="hero-side">
+          <div class="hero-icon" aria-hidden="true">&#129302;</div>
+          <h3>AI Engineering</h3>
+          <p>De la teoria a la practica en produccion</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: INTRO MÓDULO 1 -->
+    <section class="slide reference-slide outline-slide" id="slide-2">
+      <div class="geeks-header">
+        <span class="module-title">Vision General del Curso</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content outline-content">
+        <h2>Estructura del Programa (4 Modulos)</h2>
+        <div class="module-list">
+          <article class="module-item">
+            <div class="module-index blue">1</div>
+            <div class="module-copy">
+              <h3>Introduction to Generative AI for Beginners</h3>
+              <p>Fundamentos de LLMs, arquitectura probabilistica, tokens, alucinaciones y limites reales.</p>
+            </div>
+          </article>
+          <article class="module-item">
+            <div class="module-index green">2</div>
+            <div class="module-copy">
+              <h3>Using Coding Agents</h3>
+              <p>Agentes de desarrollo, herramientas (Codespaces/Agents), gestion de contexto y vibecoding con criterio.</p>
+            </div>
+          </article>
+          <article class="module-item">
+            <div class="module-index purple">3</div>
+            <div class="module-copy">
+              <h3>Introduction to AI-Assisted Development</h3>
+              <p>El rol del AI Engineer en el mercado, control Human-in-the-Loop y mejores practicas.</p>
+            </div>
+          </article>
+          <article class="module-item">
+            <div class="module-index orange">4</div>
+            <div class="module-copy">
+              <h3>Speaking AI's Language: Structured Formats</h3>
+              <p>Uso estrategico de Markdown, JSON, YAML y TOON para guiar el pensamiento de los modelos.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: M1 - BULLET 1 -->
+    <section class="slide reference-slide hero-slide" id="slide-3">
+      <div class="geeks-header">
+        <span class="module-title">Modulo 1 · Introduccion</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content hero-content">
+        <div class="hero-main">
+          <div class="hero-badge">MODULO 1</div>
+          <h1>Introduction to Generative AI for Beginners</h1>
+          <p class="hero-subtitle">En este modulo construiremos el modelo mental correcto sobre el funcionamiento interno de la Inteligencia Artificial Generativa y los LLMs.</p>
+        </div>
+        <aside class="hero-side">
+          <div class="hero-icon" aria-hidden="true">&#129504;</div>
+          <h3>4 Temas Clave</h3>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: INTRO TEMA 1 -->
+    <section class="slide" id="slide-4">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 1 · Tema 1</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>1. ¿Qué es IA Generativa realmente?</h2>
+        <div class="two-column-grid">
+          <div class="card info-card">
+            <div class="card-tag">Software Tradicional</div>
+            <h3>Determinista</h3>
+            <ul>
+              <li>Entrada $X \rightarrow$ Reglas explícitas $\rightarrow$ Salida $Y$.</li>
+              <li>Mismo input produce <strong>siempre</strong> exactamente el mismo output.</li>
+              <li>Lógica programada línea por línea por un desarrollador humano.</li>
+            </ul>
+          </div>
+          <div class="card info-card highlight">
+            <div class="card-tag">IA Generativa</div>
+            <h3>Probabilística</h3>
+            <ul>
+              <li>Predicción del siguiente elemento más probable basado en patrones.</li>
+              <li>Mapeo estadístico complejo aprendido durante el entrenamiento.</li>
+              <li>Capacidad de generar contenido original (texto, código, imágenes).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: M1 - BULLET 2 -->
+    <section class="slide" id="slide-5">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 1 · Tema 2</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>2. ¿Qué es un Large Language Model (LLM)?</h2>
+        <div class="two-column-grid">
+          <div class="card">
+            <h3>Entrenamiento a Alto Nivel (Pre-training & RLHF)</h3>
+            <p>Los modelos absorben petabytes de texto para aprender relaciones conceptuales y gramaticales. Luego se alinean mediante ajuste fino de instrucciones (Instruction Tuning) y aprendizaje por refuerzo con feedback humano (RLHF).</p>
+          </div>
+          <div class="card">
+            <h3>¿Por qué suenan tan inteligentes?</h3>
+            <p>Optimización para la <strong>coherencia y fluidez del lenguaje</strong>. El modelo no "piensa", simula razonamiento mediante el ordenamiento probabilístico de tokens coherentes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: M1 - BULLET 3 -->
+    <section class="slide" id="slide-6">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 1 · Tema 3</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>3. Cómo produce respuestas un LLM</h2>
+        <div class="three-column-grid">
+          <div class="card">
+            <div class="card-num">A</div>
+            <h3>From Prompt to Tokens</h3>
+            <p>El texto de entrada se fragmenta en "tokens" (~4 caracteres o subpalabras). La IA no procesa palabras completas ni letras individuales.</p>
+          </div>
+          <div class="card">
+            <div class="card-num">B</div>
+            <h3>Predicción Iterativa</h3>
+            <p>Calcula distribuciones de probabilidad y selecciona el siguiente token paso a paso hasta completar la respuesta.</p>
+          </div>
+          <div class="card warning">
+            <div class="card-num">C</div>
+            <h3>Alucinaciones Convincentes</h3>
+            <p>El modelo prioriza sonar fluido y persuasivo sobre decir la verdad factual. Si no tiene el dato, "completa el patrón" verosímilmente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: M1 - BULLET 4 -->
+    <section class="slide" id="slide-7">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 1 · Tema 4</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>4. Familias de Modelos y Límites</h2>
+        <div class="two-column-grid">
+          <div class="card">
+            <h3>Major Model Families & Trade-offs</h3>
+            <ul>
+              <li><strong>Modelos de Razonamiento (Reasoning):</strong> Más lentos y costosos, ideales para lógica profunda y matemáticas.</li>
+              <li><strong>Modelos Rápidos (Fast/Flash):</strong> Baja latencia y menor costo, ideales para tareas repetitivas o autocompletado.</li>
+            </ul>
+          </div>
+          <div class="card dark">
+            <h3>Límites Infranqueables de la IA</h3>
+            <ul>
+              <li>Sin intencionalidad ni comprensión real del mundo.</li>
+              <li>Sin valores morales ni ética propia.</li>
+              <li><strong>La responsabilidad nunca se delega a la IA.</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 8: INTRO MÓDULO 2 -->
+    <section class="slide module-intro-slide module2-intro" id="slide-8">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 2 · Introducción</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content module-intro-content">
+        <div class="module-intro-main">
+          <div class="hero-badge">MODULO 2</div>
+          <h1>Using Coding Agents</h1>
+          <p class="hero-subtitle">Uso practico de agentes de desarrollo, optimizacion de contexto, consumo de tokens y vibecoding con criterio profesional.</p>
+        </div>
+        <aside class="module-intro-side">
+          <div class="hero-icon" aria-hidden="true">&gt;_</div>
+          <h3>5 Temas Clave</h3>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SLIDE 9: M2 - BULLET 1 -->
+    <section class="slide" id="slide-9">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 2 · Tema 1</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>1. Qué son y cómo funcionan los Coding Agents</h2>
+        <div class="three-column-grid">
+          <div class="card highlight">
+            <h3>Procesamiento de Código por la IA</h3>
+            <p>Un agente no solo genera código: puede leer archivos, ejecutar comandos en la terminal y corregir errores automáticamente.</p>
+          </div>
+          <div class="card">
+            <h3>Tu Rol: Human-in-the-Loop</h3>
+            <p>La IA actúa como copiloto de desarrollo. Tú actúas como el arquitecto técnico que aprueba, audita y valida cada cambio.</p>
+          </div>
+          <div class="card warning">
+            <h3>Antipatrón: Copy-Paste a Ciegas</h3>
+            <p>Copiar código generado sin comprender su lógica destruye la mantenibilidad del proyecto e introduce fallas de seguridad.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 10: M2 - BULLET 2 -->
+    <section class="slide" id="slide-10">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 2 · Tema 2</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>2. Visión General de Herramientas de Agentes</h2>
+        <div class="three-column-grid">
+          <div class="card">
+            <h3>GitHub Codespaces</h3>
+            <p>Entornos de desarrollo completos en la nube con soporte nativo para agentes de código.</p>
+          </div>
+          <div class="card highlight">
+            <h3>Agents4Geeks</h3>
+            <p>Plataforma y ecosistema de agentes adaptados a la metodología del bootcamp.</p>
+            <p><a href="https://agents.4geeks.com/" target="_blank" class="external-link">🌐 Visitar agents.4geeks.com</a></p>
+          </div>
+          <div class="card">
+            <h3>Integración en Workflow</h3>
+            <p>Pasar de usar la IA como un chat aislado a integrarla directamente dentro de tu IDE.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 11: M2 - BULLET 3 -->
+    <section class="slide" id="slide-11">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 2 · Tema 3</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>3. LLMs para Código y Validación</h2>
+        <div class="two-column-grid">
+          <div class="card">
+            <h3>Criterios de Selección de Modelos</h3>
+            <p>No todos los modelos son iguales para programar. Se evalúa capacidad de mantener contexto largo, precisión sintáctica y velocidad de generación.</p>
+          </div>
+          <div class="card highlight">
+            <h3>Testing de Outputs de Modelos</h3>
+            <p><strong>Regla de oro:</strong> Si la IA genera código, tu responsabilidad es ejecutar tests unitarios o probar la interfaz inmediatamente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 12: M2 - BULLET 4 -->
+    <section class="slide" id="slide-12">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 2 · Tema 4</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>4. Entendiendo el Consumo de Tokens</h2>
+        <div class="two-column-grid">
+          <div class="card">
+            <h3>Pricing & Cost Management</h3>
+            <p>Los proveedores cobran por tokens de entrada (Prompt) y de salida (Completion). Enviar repositorios enteros sin filtrar multiplica los costos exponencialmente.</p>
+          </div>
+          <div class="card">
+            <h3>Optimización del Uso de Tokens</h3>
+            <ul>
+              <li>Proporcionar archivos relevantes de manera explícita.</li>
+              <li>Usar `.gitignore` o `.promptignore` para excluir archivos innecesarios.</li>
+              <li>Evitar incluir librerías compiladas o logs en la ventana de contexto.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 13: M2 - BULLET 5 -->
+    <section class="slide" id="slide-13">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 2 · Tema 5</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>5. Vibecoding: Iteración sobre Perfección</h2>
+        <div class="three-column-grid">
+          <div class="card">
+            <h3>1. Lectura Crítica</h3>
+            <p>Lee el diff antes de aplicar. Entiende la intención detrás de la solución propuesta.</p>
+          </div>
+          <div class="card warning">
+            <h3>2. Antipatrón de Generar sin Probar</h3>
+            <p>Pedir 5 cambios seguidos a la IA sin probar cada paso intermedio garantiza un fallo sistémico.</p>
+          </div>
+          <div class="card highlight">
+            <h3>3. Resolución Autónoma</h3>
+            <p>Aprende a usar los mensajes de error del compilador/terminal como feedback directo para la IA.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 14: INTRO MÓDULO 3 -->
+    <section class="slide module-intro-slide module3-intro" id="slide-14">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 3 · Introducción</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content module-intro-content">
+        <div class="module-intro-main">
+          <div class="hero-badge">MODULO 3</div>
+          <h1>Introduction to AI-Assisted Development</h1>
+          <p class="hero-subtitle">El rol del AI Engineer en la industria, mejores practicas de trabajo colaborativo y control absoluto de la arquitectura.</p>
+        </div>
+        <aside class="module-intro-side">
+          <div class="hero-icon" aria-hidden="true">&#128104;&#8205;&#128187;</div>
+          <h3>4 Temas Clave</h3>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SLIDE 15: M3 - BULLET 1 -->
+    <section class="slide" id="slide-15">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 3 · Tema 1</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>1. El Rol del AI Engineer en el Mercado</h2>
+        <div class="two-column-grid">
+          <div class="card">
+            <h3>Evolución del Perfil Técnico</h3>
+            <p>El valor del desarrollador ya no reside en memorizar sintaxis, sino en la **arquitectura del sistema, la resolución de problemas y la orquestación de herramientas de IA**.</p>
+          </div>
+          <div class="card highlight">
+            <h3>AI as Your Coding Partner</h3>
+            <p>Un flujo de co-programación donde la IA actúa como un "junior veloz" que requiere supervisión arquitectónica constante por parte del desarrollador senior/lead.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 16: M3 - BULLET 2 -->
+    <section class="slide" id="slide-16">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 3 · Tema 2</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>2. Human in the Loop: Tú sigues al mando</h2>
+        <div class="two-column-grid">
+          <div class="card warning">
+            <h3>The Path of Least Resistance</h3>
+            <p>La tentación de delegar todo el pensamiento crítico a la IA. Aceptar soluciones mediocres solo porque "funcionan a la primera" destruye la mantenibilidad del código.</p>
+          </div>
+          <div class="card highlight">
+            <h3>Supervisión Activa</h3>
+            <p>Definir requerimientos claros, establecer barreras de contención (constraints) y validar constantemente la lógica del negocio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 17: M3 - BULLET 3 -->
+    <section class="slide" id="slide-17">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 3 · Tema 3</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>3. Estrategia de Iteración vs. Reiniciar Chat</h2>
+        <div class="two-column-grid">
+          <div class="card">
+            <h3>¿Cuándo Iterar en el mismo Chat?</h3>
+            <p>Para refinamientos pequeños, corrección de sintaxis inmediata o ajuste de estilos cuando el contexto actual es limpio y preciso.</p>
+          </div>
+          <div class="card warning">
+            <h3>¿Cuándo Limpiar y Empezar de Nuevo?</h3>
+            <p>Cuando el modelo entra en bucles de error, el historial está saturado o la IA ignora las instrucciones originales debido a la degradación de la atención del contexto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 18: INTRO MÓDULO 4 -->
+    <section class="slide module-intro-slide module4-intro" id="slide-18">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 4 · Introducción</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content module-intro-content">
+        <div class="module-intro-main">
+          <div class="hero-badge">MODULO 4</div>
+          <h1>Speaking AI's Language: Structured Formats</h1>
+          <p class="hero-subtitle">Domina los formatos Markdown, JSON, YAML y TOON para enviar contexto limpio y obtener salidas garantizadas.</p>
+        </div>
+        <aside class="module-intro-side">
+          <div class="hero-icon" aria-hidden="true">&#128207;</div>
+          <h3>5 Temas Clave</h3>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SLIDE 19: M4 - BULLET 1 -->
+    <section class="slide" id="slide-19">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 4 · Tema 1</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>1. Estructura como Contexto: Por qué importa</h2>
+        <div class="two-column-grid">
+          <div class="card">
+            <h3>How AI Interprets Structure</h3>
+            <p>Los delimitadores visuales y estructurales permiten a la capa de atención del Transformer asignar pesos más altos a las secciones críticas (ej. Reglas vs. Código base).</p>
+          </div>
+          <div class="card warning">
+            <h3>Antipatrón: Chaos No Estructurado</h3>
+            <p>Escribir prompts como "bloques gigantes de texto plano" incrementa drásticamente la probabilidad de que la IA pase por alto restricciones fundamentales.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 20: M4 - BULLET 2 (COMPARACIÓN MARKDOWN) -->
+    <section class="slide" id="slide-20">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 4 · Tema 2</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>2. Markdown para Prompts Efectivos</h2>
+        <p class="section-desc">Comparación lado a lado: cómo escribes el archivo Markdown en bruto (Raw) versus cómo lo interpreta la interfaz.</p>
+        
+        <div class="two-column-grid">
+          <!-- Editor Raw -->
+          <div class="editor-window">
+            <div class="editor-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="title">prompt.md (Sin Previsualizar / Raw)</span>
+            </div>
+            <pre class="code-block"><code><span class="md-header"># Rol del Agente</span>
+Eres un <span class="md-bold">**experto en React**</span>.
+
+<span class="md-header">## Reglas de Desarrollo</span>
+- Usa TypeScript en modo estricto
+- Implementa componentes funcionales
+
+<span class="md-header">## Código Base</span>
+&#96;&#96;&#96;javascript
+const message = "Hello World";
+console.log(message);
+&#96;&#96;&#96;</code></pre>
+          </div>
+
+          <!-- Previsualización Renderizada -->
+          <div class="editor-window preview-window">
+            <div class="editor-header light">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="title">👁️ Previsualización (Renderizado)</span>
+            </div>
+            <div class="preview-content">
+              <h1>Rol del Agente</h1>
+              <p>Eres un <strong>experto en React</strong>.</p>
+              <h2>Reglas de Desarrollo</h2>
+              <ul>
+                <li>Usa TypeScript en modo estricto</li>
+                <li>Implementa componentes funcionales</li>
+              </ul>
+              <h2>Código Base</h2>
+              <div class="rendered-code">
+                <code><span class="kw">const</span> message = <span class="str">"Hello World"</span>;<br><span class="fn">console</span>.log(message);</code>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 21: M4 - BULLET 3 (JSON) -->
+    <section class="slide" id="slide-21">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 4 · Tema 3</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>3. JSON: El estándar para Salidas e Integración</h2>
+        <div class="two-column-grid">
+          <div class="card">
+            <h3>¿Cuándo exigir salida en JSON?</h3>
+            <p>Ideal cuando la respuesta de la IA debe ser consumida programáticamente por un backend, base de datos o sistema automatizado.</p>
+            <ul>
+              <li>Estructura rígida de claves y valores.</li>
+              <li>Soporte para Arrays y Objetos anidados.</li>
+              <li>Fácilmente validable con JSON Schemas.</li>
+            </ul>
+          </div>
+          
+          <div class="editor-window">
+            <div class="editor-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="title">output-schema.json</span>
+            </div>
+            <pre class="code-block"><code>{
+  <span class="key">"status"</span>: <span class="str">"success"</span>,
+  <span class="key">"candidate"</span>: {
+    <span class="key">"name"</span>: <span class="str">"Diego Zárate"</span>,
+    <span class="key">"skills"</span>: [<span class="str">"TypeScript"</span>, <span class="str">"Python"</span>, <span class="str">"GenAI"</span>]
+  },
+  <span class="key">"score"</span>: <span class="num">98.5</span>
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 22: M4 - BULLET 4 (YAML) -->
+    <section class="slide" id="slide-22">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 4 · Tema 4</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>4. YAML: Legibilidad y Configuración</h2>
+        <div class="two-column-grid">
+          <div class="card">
+            <h3>¿Dónde se destaca YAML?</h3>
+            <p>YAML utiliza indentación limpia en lugar de llaves o corchetes, siendo muy amigable para la lectura humana y la configuración de agentes.</p>
+            <ul>
+              <li>Excelente para definir instrucciones de Agentes.</li>
+              <li>Reduce el ruido sintáctico de llaves y comillas.</li>
+              <li>Fácil de editar por desarrolladores.</li>
+            </ul>
+          </div>
+          
+          <div class="editor-window">
+            <div class="editor-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="title">agent-config.yaml</span>
+            </div>
+            <pre class="code-block"><code><span class="key">agent</span>:
+  <span class="key">name</span>: <span class="str">CodeReviewer</span>
+  <span class="key">version</span>: <span class="num">2.1</span>
+  <span class="key">rules</span>:
+    - <span class="str">Require strict type checks</span>
+    - <span class="str">Check for memory leaks</span>
+  <span class="key">temperature</span>: <span class="num">0.2</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 23: M4 - BULLET 5 (TOON) -->
+    <section class="slide" id="slide-23">
+      <div class="geeks-header">
+        <span class="module-title">Módulo 4 · Tema 5</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content">
+        <h2>5. TOON y Formatos Emergentes para Agentes</h2>
+        <div class="two-column-grid">
+          <div class="card highlight">
+            <h3>¿Qué es TOON?</h3>
+            <p>Formatos optimizados de representación de datos diseñados para reducir al mínimo el consumo de tokens manteniendo alta precisión sintáctica para los LLMs.</p>
+            <ul>
+              <li>Ahorro de hasta un 30-40% de tokens frente a JSON.</li>
+              <li>Ideal para transferencias masivas entre agentes.</li>
+            </ul>
+          </div>
+          
+          <div class="editor-window">
+            <div class="editor-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="title">payload.toon</span>
+            </div>
+            <pre class="code-block"><code><span class="key">@agent</span>:CodeFixer
+<span class="key">@target</span>:src/app.ts
+<span class="key">#fix</span>:[null_check_added]
+<span class="key">+line12</span>: if (!user) return null;</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 24: CIERRE / PREGUNTAS -->
+    <section class="slide final-slide" id="slide-24">
+      <div class="geeks-header">
+        <span class="module-title">Final del Curso</span>
+        <span class="brand">&lt;/&gt; 4Geeks Academy</span>
+      </div>
+      <div class="slide-content final-content">
+        <div class="final-main">
+          <div class="hero-badge">BOOTCAMP READY</div>
+          <h1>Todo listo para tu Bootcamp!</h1>
+          <p class="hero-subtitle">Has pasado de ver la IA como una caja negra a dominarla como una herramienta de ingenieria de alto impacto.</p>
+          <p class="final-link">Preguntas o comentarios?</p>
+        </div>
+        <aside class="final-side">
+          <div class="hero-icon" aria-hidden="true">&#127891;</div>
+          <h3>4Geeks Academy</h3>
+          <p>AI Engineering Program</p>
+        </aside>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <div class="nav-controls">
+    <button id="prevBtn" onclick="changeSlide(-1)">❮ Anterior</button>
+    <span id="slideIndicator">Diapositiva 1</span>
+    <button id="nextBtn" onclick="changeSlide(1)">Siguiente ❯</button>
+  </div>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const indicator = document.getElementById('slideIndicator');
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.remove('active');
+        if (i === index) slide.classList.add('active');
+      });
+      indicator.textContent = `Diapositiva ${index + 1} de ${slides.length}`;
+    }
+
+    function changeSlide(direction) {
+      currentSlide += direction;
+      if (currentSlide < 0) currentSlide = 0;
+      if (currentSlide >= slides.length) currentSlide = slides.length - 1;
+      showSlide(currentSlide);
+    }
+
+    // Navegación con teclado (Flechas Izquierda / Derecha)
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === 'PageDown') changeSlide(1);
+      if (e.key === 'ArrowLeft' || e.key === 'PageUp') changeSlide(-1);
+    });
+
+    showSlide(currentSlide);
+  </script>
+</body>
+</html>
